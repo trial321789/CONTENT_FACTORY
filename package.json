@@ -1,0 +1,13 @@
+{
+  "name": "content-factory",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Auto video maker (HTML/CSS/JS canvas engine + dashboard + plan controller)",
+  "type": "module",
+  "scripts": {
+    "serve": "python -m http.server 8080",
+    "plan:specs": "node controller/src/render_plan.mjs --plan ./projects/plans/week-plan.csv",
+    "plan:today": "node controller/src/render_plan.mjs --plan ./projects/plans/week-plan.csv --today",
+    "convert:mp4": "node controller/src/convert_mp4.mjs"
+  }
+}

@@ -1,0 +1,4 @@
+date,platform,template,hook,body_text,cta,bg_asset,music,duration_s,status,output_file,spec_file
+2026-12-07,reels,kinetic-caption,Stop scrolling,3 quick tips to grow faster|Tip 1: Hook in 1s|Tip 2: Add captions|Tip 3: One idea per video,Follow for more,,,15,spec-ready,output/2026-12-07_stop-scrolling.webm,projects/generated/2026-12-07_stop-scrolling.json
+2026-12-08,shorts,kinetic-caption,Quote of the day,Small steps every day|lead to big results,Subscribe,,,12,spec-ready,output/2026-12-08_quote-of-the-day.webm,projects/generated/2026-12-08_quote-of-the-day.json
+2026-12-09,reels,kinetic-caption,Did you know?,Consistency beats intensity|Show up daily,Save this,,,12,spec-ready,output/2026-12-09_did-you-know.webm,projects/generated/2026-12-09_did-you-know.json

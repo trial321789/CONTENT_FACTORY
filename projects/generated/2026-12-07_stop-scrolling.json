@@ -1,0 +1,68 @@
+{
+  "title": "Stop scrolling",
+  "aspect": "9:16",
+  "fps": 30,
+  "background": {
+    "type": "gradient",
+    "colors": [
+      "#141E30",
+      "#243B55"
+    ]
+  },
+  "brand": {
+    "name": "",
+    "color": "#7CFF6B",
+    "fontFamily": "Arial"
+  },
+  "music": null,
+  "scenes": [
+    {
+      "type": "kinetic-caption",
+      "duration": 3.281,
+      "lines": [
+        "Stop scrolling"
+      ]
+    },
+    {
+      "type": "kinetic-caption",
+      "duration": 4.688,
+      "lines": [
+        "3 quick tips to grow faster",
+        "Tip 1: Hook in 1s"
+      ]
+    },
+    {
+      "type": "kinetic-caption",
+      "duration": 4.688,
+      "lines": [
+        "Tip 2: Add captions",
+        "Tip 3: One idea per video"
+      ]
+    },
+    {
+      "type": "kinetic-caption",
+      "duration": 2.344,
+      "lines": [
+        "Follow for more"
+      ]
+    }
+  ],
+  "meta": {
+    "date": "2026-12-07",
+    "platform": "reels",
+    "template": "kinetic-caption",
+    "sourceRow": {
+      "date": "2026-12-07",
+      "platform": "reels",
+      "template": "kinetic-caption",
+      "hook": "Stop scrolling",
+      "body_text": "3 quick tips to grow faster|Tip 1: Hook in 1s|Tip 2: Add captions|Tip 3: One idea per video",
+      "cta": "Follow for more",
+      "bg_asset": "",
+      "music": "",
+      "duration_s": "15",
+      "status": "pending",
+      "output_file": ""
+    }
+  }
+}

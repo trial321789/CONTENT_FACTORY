@@ -1,0 +1,60 @@
+{
+  "title": "Quote of the day",
+  "aspect": "9:16",
+  "fps": 30,
+  "background": {
+    "type": "gradient",
+    "colors": [
+      "#141E30",
+      "#243B55"
+    ]
+  },
+  "brand": {
+    "name": "",
+    "color": "#7CFF6B",
+    "fontFamily": "Arial"
+  },
+  "music": null,
+  "scenes": [
+    {
+      "type": "kinetic-caption",
+      "duration": 2.88,
+      "lines": [
+        "Quote of the day"
+      ]
+    },
+    {
+      "type": "kinetic-caption",
+      "duration": 6.72,
+      "lines": [
+        "Small steps every day",
+        "lead to big results"
+      ]
+    },
+    {
+      "type": "kinetic-caption",
+      "duration": 2.4,
+      "lines": [
+        "Subscribe"
+      ]
+    }
+  ],
+  "meta": {
+    "date": "2026-12-08",
+    "platform": "shorts",
+    "template": "kinetic-caption",
+    "sourceRow": {
+      "date": "2026-12-08",
+      "platform": "shorts",
+      "template": "kinetic-caption",
+      "hook": "Quote of the day",
+      "body_text": "Small steps every day|lead to big results",
+      "cta": "Subscribe",
+      "bg_asset": "",
+      "music": "",
+      "duration_s": "12",
+      "status": "pending",
+      "output_file": ""
+    }
+  }
+}

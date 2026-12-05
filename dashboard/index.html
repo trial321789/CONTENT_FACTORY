@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Content Factory - Dashboard</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <h1>Content Factory</h1>
+        <p class="sub">Auto video maker (HTML/CSS/JS) — preview & export</p>
+      </div>
+      <div class="badge">MVP</div>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <h2>Video settings</h2>
+
+        <div class="spec-box">
+          <label>Load generated spec (from week plan)
+            <select id="specSelect">
+              <option value="">-- pick a generated spec (serve via http) --</option>
+              <option value="../projects/generated/2026-12-07_stop-scrolling.json">2026-12-07_stop-scrolling.json</option>
+              <option value="../projects/generated/2026-12-08_quote-of-the-day.json">2026-12-08_quote-of-the-day.json</option>
+              <option value="../projects/generated/2026-12-09_did-you-know.json">2026-12-09_did-you-know.json</option>
+            </select>
+          </label>
+          <label>Or pick a spec JSON file
+            <input id="specFile" type="file" accept=".json,application/json" />
+          </label>
+          <div class="actions"><button id="btnLoadSpec">Load spec</button></div>
+        </div>
+
+        <label>Template
+          <select id="template">
+            <option value="kinetic-caption" selected>Kinetic Caption</option>
+          </select>
+        </label>
+
+        <div class="row">
+          <label>Aspect
+            <select id="aspect">
+              <option value="9:16" selected>9:16 (Reels/Shorts)</option>
+              <option value="16:9">16:9 (YouTube)</option>
+              <option value="1:1">1:1 (Square)</option>
+            </select>
+          </label>
+          <label>Duration (s)
+            <input id="duration" type="number" min="3" max="120" value="15" />
+          </label>
+          <label>FPS
+            <input id="fps" type="number" min="15" max="60" value="30" />
+          </label>
+        </div>
+
+        <label>Hook (first 1-2s)
+          <input id="hook" type="text" placeholder="Stop scrolling..." />
+        </label>
+
+        <label>Body lines (one per line, or use | )
+          <textarea id="body" rows="5" placeholder="Tip 1: Hook in 1s&#10;Tip 2: Add captions&#10;Tip 3: One idea per video"></textarea>
+        </label>
+
+        <label>CTA (last scene)
+          <input id="cta" type="text" placeholder="Follow for more" />
+        </label>
+
+        <div class="row">
+          <label>Brand name
+            <input id="brandName" type="text" placeholder="Your name/channel" />
+          </label>
+          <label>Brand color
+            <input id="brandColor" type="color" value="#7CFF6B" />
+          </label>
+        </div>
+
+        <div class="actions">
+          <button id="btnPreview" class="primary">Preview</button>
+          <button id="btnPlay">Play</button>
+          <button id="btnStop">Stop</button>
+          <button id="btnExport" class="accent">Export WebM</button>
+        </div>
+
+        <p id="status" class="status">Ready.</p>
+        <p class="hint">Tip: serve this folder via <code>python -m http.server 8080</code> and open <code>/dashboard/</code>. For MP4, use the controller + FFmpeg.</p>
+      </section>
+
+      <section class="panel preview-panel">
+        <h2>Preview</h2>
+        <div class="canvas-wrap">
+          <canvas id="canvas" width="1080" height="1920"></canvas>
+        </div>
+        <div class="meta">
+          <span id="metaSize">1080x1920</span>
+          <span id="metaTime">0.0s / 15.0s</span>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./config.js"></script>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# secrets / local config
+.env
+.env.*
+!.env.example
+
+# outputs and generated files
+output/
+BACKUPS/
+projects/*/renders/
+projects/*/output/
+
+# dependencies / caches
+node_modules/
+.cache/
+.tmp/
+temp/
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# media caches
+*.mp4.tmp
+*.webm.tmp
